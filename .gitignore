@@ -1,0 +1,11 @@
+# MSI is attached via GitHub Releases — do not commit binaries
+*.msi
+*.msix
+*.exe
+
+# Local build copies (optional staging)
+releases/
+
+# OS
+Thumbs.db
+.DS_Store
