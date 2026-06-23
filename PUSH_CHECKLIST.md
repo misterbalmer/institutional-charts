@@ -1,5 +1,23 @@
 # Push checklist — AI Beta Edition 2.2.0 (do not run until approved)
 
+## 0. Pre-push safety (must pass)
+
+**This repo is public marketing only.** Never commit:
+
+- `_IC/desktop-tauri/` source, `src-tauri/`, Rust, frontend, or any product code
+- `.env`, license keys, API secrets, `connector.log`, runtime JSON state
+- Unbuilt source trees — only README, screenshots, `.gitignore` go to git
+
+**MSI:** attach via GitHub Releases UI / `gh release create` — **not** `git add`.
+
+**Verify before push:**
+
+```powershell
+git -C GitHub_Release_InstitutionalCharts ls-files
+```
+
+Expected only: `.gitattributes`, `.gitignore`, `README.md`, `PUSH_CHECKLIST.md`, `screenshots/*`
+
 ## 1. Repo
 
 - [ ] Create or confirm GitHub repo (suggested: `institutional-charts` under `misterbalmer`)
@@ -16,8 +34,7 @@
 Source files on disk:
 
 ```
-_IC/desktop-tauri/src-tauri/target/release/bundle/msi/
-  Institutional Charts_AI_Beta_Edition_2.2.0_x64_en-US.msi   (~15 MB)
+Institutional Charts_AI_Beta_Edition_2.2.0_x64_en-US.msi   (~15 MB, local build output)
 ```
 
 Optional: attach `screenshots/Konsole.png` and `screenshots/Chart.png` again as release assets (README already embeds from repo).

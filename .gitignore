@@ -3,6 +3,9 @@
 *.msix
 *.exe
 
+# Local-only ops (may contain machine paths)
+publish-release.ps1
+
 # Local build copies (optional staging)
 releases/
 
